@@ -1,15 +1,6 @@
 {
   "target_date": "",
-  "applicants": [
-    {
-      "name": "시안",
-      "timestamp": "2026-12-03T08:16:46.846Z"
-    },
-    {
-      "name": "피치",
-      "timestamp": "2026-12-03T12:02:00.171Z"
-    }
-  ],
+  "applicants": [],
   "guests": [],
   "sante_opt_out": true,
   "sante_status_updated_at": "2026-12-02T08:21:43.410Z"
