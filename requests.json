@@ -1,7 +1,16 @@
 {
   "target_date": "",
   "applicants": [],
-  "guests": [],
+  "guests": [
+    {
+      "name": "곽효근(스파이더) (뮤츠)",
+      "car_type": "SUV",
+      "location": [
+        "관리실"
+      ],
+      "timestamp": "2026-12-07T07:43:37.585Z"
+    }
+  ],
   "sante_opt_out": true,
   "sante_status_updated_at": "2026-12-02T08:21:43.410Z"
 }
