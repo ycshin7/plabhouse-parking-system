@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "admin": [
+      "후크 (SUV) 수동입력"
+    ],
+    "tower": [],
+    "wait": [],
+    "slack_notified": false
+  },
+  {
     "date": "2026-12-04",
     "admin": [
       "피치 (SUV) 21:02"
