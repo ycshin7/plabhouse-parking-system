@@ -4,7 +4,9 @@
     "admin": [
       "후크 (SUV) 수동입력"
     ],
-    "tower": [],
+    "tower": [
+      "루니 (SEDAN) 수동입력"
+    ],
     "wait": [],
     "slack_notified": true
   },
