@@ -1,6 +1,11 @@
 {
   "target_date": "",
-  "applicants": [],
+  "applicants": [
+    {
+      "name": "피치",
+      "timestamp": "2026-12-07T14:04:34.718Z"
+    }
+  ],
   "guests": [
     {
       "name": "곽효근(스파이더) (뮤츠)",
