@@ -5,7 +5,8 @@
       "피치 (SUV) 19:45"
     ],
     "tower": [
-      "시안 (SEDAN) 09:45"
+      "시안 (SEDAN) 09:45",
+      "루니 (SEDAN) 수동입력"
     ],
     "wait": [],
     "slack_notified": true,
