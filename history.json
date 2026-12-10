@@ -4,7 +4,9 @@
     "admin": [
       "제리  (SUV) 08:44"
     ],
-    "tower": [],
+    "tower": [
+      "루니 (SEDAN) 수동입력"
+    ],
     "wait": [],
     "slack_notified": true,
     "created_at": "2026-12-09T15:20:06.997Z"
