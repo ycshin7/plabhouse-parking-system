@@ -1,6 +1,11 @@
 {
   "target_date": "",
-  "applicants": [],
+  "applicants": [
+    {
+      "name": "시안",
+      "timestamp": "2026-12-15T09:21:10.422Z"
+    }
+  ],
   "guests": [
     {
       "name": "최율/오프원 (뮤츠)",
