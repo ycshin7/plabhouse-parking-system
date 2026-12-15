@@ -1,7 +1,16 @@
 {
   "target_date": "",
   "applicants": [],
-  "guests": [],
+  "guests": [
+    {
+      "name": "최율/오프원 (뮤츠)",
+      "car_type": "SUV",
+      "location": [
+        "관리실"
+      ],
+      "timestamp": "2026-12-15T06:10:45.009Z"
+    }
+  ],
   "sante_opt_out": false,
   "sante_status_updated_at": "2026-12-07T14:05:21.659Z"
 }
