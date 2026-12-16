@@ -1,15 +1,6 @@
 {
   "target_date": "",
-  "applicants": [
-    {
-      "name": "제리 ",
-      "timestamp": "2026-12-15T22:55:57.775Z"
-    },
-    {
-      "name": "뚜비",
-      "timestamp": "2026-12-16T11:46:53.247Z"
-    }
-  ],
+  "applicants": [],
   "guests": [],
   "sante_opt_out": false,
   "sante_status_updated_at": "2026-12-07T14:05:21.659Z"
