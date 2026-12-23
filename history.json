@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-24",
+    "admin": [
+      "뚜비 (SUV) 수동입력"
+    ],
+    "tower": [],
+    "wait": [],
+    "slack_notified": false
+  },
+  {
     "date": "2026-12-23",
     "admin": [
       "라크 (SUV) 22:50"
