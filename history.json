@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-30",
+    "admin": [
+      "후크 (SUV) 20:40"
+    ],
+    "tower": [],
+    "wait": [],
+    "slack_notified": true,
+    "created_at": "2026-12-29T15:20:06.835Z"
+  },
+  {
     "date": "2026-12-29",
     "admin": [
       "라크 (SUV) 23:45"
