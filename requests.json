@@ -2,6 +2,6 @@
   "target_date": "",
   "applicants": [],
   "guests": [],
-  "sante_opt_out": false,
-  "sante_status_updated_at": "2026-12-07T14:05:21.659Z"
+  "sante_opt_out": true,
+  "sante_status_updated_at": "2026-12-29T03:23:31.282Z"
 }
